@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Helvetia Meta - Швейцарский стандарт приватности</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: #ffffff;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            text-align: center;
+        }
+
+        .logo {
+            font-size: 64px;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+            font-weight: 700;
+        }
+
+        .tagline {
+            font-size: 24px;
+            margin-bottom: 40px;
+            opacity: 0.9;
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin: 40px 0;
+        }
+
+        .feature {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            padding: 30px;
+            border-radius: 15px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .feature-icon {
+            font-size: 48px;
+            margin-bottom: 15px;
+        }
+
+        .feature h3 {
+            font-size: 20px;
+            margin-bottom: 10px;
+        }
+
+        .feature p {
+            font-size: 14px;
+            opacity: 0.8;
+            line-height: 1.6;
+        }
+
+        .cta {
+            margin-top: 40px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #ffffff;
+            color: #667eea;
+            padding: 20px 50px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-size: 20px;
+            font-weight: 600;
+            transition: transform 0.3s, box-shadow 0.3s;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+        }
+
+        .pricing {
+            margin-top: 60px;
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            padding: 40px;
+            border-radius: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .pricing h2 {
+            font-size: 32px;
+            margin-bottom: 30px;
+        }
+
+        .price-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+
+        .price-card {
+            background: rgba(255, 255, 255, 0.15);
+            padding: 30px;
+            border-radius: 15px;
+            border: 2px solid rgba(255, 255, 255, 0.3);
+        }
+
+        .price-card h3 {
+            font-size: 24px;
+            margin-bottom: 10px;
+        }
+
+        .price {
+            font-size: 36px;
+            font-weight: 700;
+            margin: 15px 0;
+        }
+
+        .price-features {
+            list-style: none;
+            margin-top: 20px;
+            font-size: 14px;
+        }
+
+        .price-features li {
+            margin: 10px 0;
+        }
+
+        .footer {
+            margin-top: 60px;
+            opacity: 0.7;
+            font-size: 14px;
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 32px;
+            }
+            .tagline {
+                font-size: 18px;
+            }
+            .features {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="logo">🛡️</div>
+        <h1>Helvetia Meta</h1>
+        <p class="tagline">Швейцарский стандарт приватности для ваших креативов</p>
+
+        <div class="features">
+            <div class="feature">
+                <div class="feature-icon">🪄</div>
+                <h3>Уникализация</h3>
+                <p>Удаление метаданных, изменение структуры файлов для обхода антифрод систем</p>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">🔒</div>
+                <h3>Приватность</h3>
+                <p>Файлы удаляются сразу после обработки. Никаких логов.</p>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">⚡</div>
+                <h3>Быстро</h3>
+                <p>Обработка фото за секунды, видео — за минуты</p>
+            </div>
+        </div>
+
+        <div class="cta">
+            <a href="https://t.me/helvetia_meta_bot" class="btn">Запустить бота</a>
+        </div>
+
+        <div class="pricing">
+            <h2>💎 Тарифы</h2>
+            <div class="price-grid">
+                <div class="price-card">
+                    <h3>🎁 Trial</h3>
+                    <div class="price">FREE</div>
+                    <ul class="price-features">
+                        <li>✅ 3 обработки</li>
+                        <li>✅ Фото и видео</li>
+                        <li>✅ Без регистрации</li>
+                    </ul>
+                </div>
+                <div class="price-card">
+                    <h3>💎 Pro Month</h3>
+                    <div class="price">15 USDT</div>
+                    <ul class="price-features">
+                        <li>✅ 30 дней</li>
+                        <li>✅ Неограниченно</li>
+                        <li>✅ Приоритет</li>
+                    </ul>
+                </div>
+                <div class="price-card">
+                    <h3>♾️ Pro Lifetime</h3>
+                    <div class="price">90 USDT</div>
+                    <ul class="price-features">
+                        <li>✅ Навсегда</li>
+                        <li>✅ Неограниченно</li>
+                        <li>✅ VIP поддержка</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>Made with 🇨🇭 in Zürich</p>
+            <p>Support: @helvetia_support</p>
+        </div>
+    </div>
+</body>
+</html>

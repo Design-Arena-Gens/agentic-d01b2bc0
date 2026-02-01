@@ -1,0 +1,45 @@
+version: '3.8'
+
+services:
+  helvetia-bot:
+    build: .
+    container_name: helvetia-meta
+    restart: unless-stopped
+
+    # Memory limit for 2GB RAM VPS
+    mem_limit: 1.5g
+    memswap_limit: 1.5g
+
+    # CPU limit
+    cpus: 2
+
+    # Environment variables (load from .env)
+    env_file:
+      - .env
+
+    # Volumes for persistence
+    volumes:
+      - ./data:/app/data
+      - ./temp:/app/temp
+
+    # Network mode
+    network_mode: bridge
+
+    # Ports (only needed for webhook mode)
+    ports:
+      - "${WEBHOOK_PORT:-8080}:8080"
+
+    # Health check
+    healthcheck:
+      test: ["CMD", "python", "-c", "import os; os.path.exists('/app/data/helvetia.db')"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+
+    # Logging configuration (limit log size)
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"
